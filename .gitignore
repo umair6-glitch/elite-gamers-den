@@ -1,0 +1,23 @@
+# Database credentials
+db.php
+.env
+
+# Temporary setup files
+create_admin.php
+
+# Database backups
+*.sql
+*.sql.gz
+
+# Backup files
+*.bak
+*.log
+*.zip
+# VS Code settings
+.vscode/
+
+# Local testing file
+test_db.php
+
+# Private project document
+Project Proposal-SA24610778.pdf
